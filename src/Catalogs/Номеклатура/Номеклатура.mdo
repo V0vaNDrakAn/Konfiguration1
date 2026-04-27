@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a68b54ab-cc51-479b-be0e-ff00d951b4cc">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a68b54ab-cc51-479b-be0e-ff00d951b4cc">
   <producedTypes>
     <objectType typeId="9d7c61dc-37a3-4866-bbda-0bad3481fda8" valueTypeId="d7b96535-786e-4366-80e2-cc4b469ba491"/>
     <refType typeId="94753383-4dee-42da-b22d-82070f0a16dd" valueTypeId="b8f4f5a0-daf0-4629-b977-944e26be98a5"/>
@@ -30,4 +30,20 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="566de3e1-55c1-427b-96b2-2ff8075963a8">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
 </mdclass:Catalog>
